@@ -227,7 +227,7 @@ export default function Technology() {
           />
           <div className="reveal stagger-1 mx-auto mt-12 max-w-5xl">
             <div className="glass-card rounded-[32px] p-6">
-              <img src={illustrations.privacyEncryption} alt="Privacy encryption" className="w-full object-contain" />
+              <img src={illustrations.privacyEncryption} alt="A clinician working at a laptop" className="mx-auto w-full max-w-[440px] rounded-2xl object-contain" />
             </div>
           </div>
         </div>

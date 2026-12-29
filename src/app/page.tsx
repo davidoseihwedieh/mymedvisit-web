@@ -138,8 +138,8 @@ export default function Home() {
               </div>
               <div className="glass-card flex items-center justify-center rounded-[28px] p-6 sm:p-8">
                 <Image
-                  alt="Illustration of several people in different everyday settings — a living room, a clinic desk, a kitchen, and a walk outdoors — connected by lines representing shared information"
-                  className="mx-auto h-auto w-full max-w-[320px] object-contain"
+                  alt="Four scenes showing people at home, a clinician at work, and a person outdoors"
+                  className="mx-auto h-auto w-full max-w-[320px] rounded-2xl object-contain"
                   height={1024}
                   src={illustrations.familySharing}
                   unoptimized
@@ -263,8 +263,8 @@ export default function Home() {
               <div>
                 <div className="glass-card flex min-h-[300px] items-center justify-center rounded-[28px] p-8">
                   <Image
-                    alt="Illustration representing privacy and user control"
-                    className="h-auto w-full max-w-[280px] object-contain"
+                    alt="A clinician working at a laptop"
+                    className="h-auto w-full max-w-[280px] rounded-2xl object-contain"
                     height={1024}
                     src={illustrations.privacyEncryption}
                     unoptimized

@@ -41,11 +41,11 @@ export default function HeroSection() {
           <div className="reveal stagger-2 relative">
             <div className="glass-card flex items-center justify-center rounded-[28px] p-6 sm:p-8">
               <Image
-                alt="Illustration of a clinician and a person seated together in conversation, with a phone between them representing a captured visit"
-                className="mx-auto h-auto w-full max-w-[360px] object-contain"
+                alt="A clinician and a patient talking together in a care setting"
+                className="mx-auto h-auto w-full max-w-[360px] rounded-2xl object-contain"
                 height={1024}
                 priority
-                src="/mmv_website_images/illustration-hero-voice-capture.png"
+                src="/mmv_website_images/photo-clinician-conversation.jpg"
                 unoptimized
                 width={1024}
               />

@@ -118,7 +118,7 @@ export default function HowItWorks() {
                 <div className={`reveal stagger-2 ${index % 2 === 1 ? 'lg:order-1' : ''}`}>
                   <div className="glass-card rounded-[28px] p-8">
                     {step.visual === 'capture' && (
-                      <img src={illustrations.heroVoiceCapture} alt="Voice capture" className="w-full object-contain" />
+                      <img src={illustrations.heroVoiceCapture} alt="A clinician and a patient talking together in a care setting" className="w-full rounded-2xl object-contain" />
                     )}
                     {step.visual === 'process' && (
                       <img src={illustrations.aiProcessing} alt="AI processing" className="w-full object-contain no-shadow-bg" />
@@ -127,7 +127,7 @@ export default function HowItWorks() {
                       <img src={illustrations.healthJournal} alt="Health journal" className="w-full object-contain" />
                     )}
                     {step.visual === 'share' && (
-                      <img src={illustrations.familySharing} alt="Family sharing" className="w-full object-contain" />
+                      <img src={illustrations.familySharing} alt="Four scenes showing people at home, a clinician at work, and a person outdoors" className="w-full rounded-2xl object-contain" />
                     )}
                   </div>
                 </div>
